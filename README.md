@@ -1,3 +1,8 @@
+
+<div align="right">
+  <img src="https://komarev.com/ghpvc/?username=Az3ll3&color=FF2079&style=flat-square&label=views" alt="Profile views">
+</div>
+
 <div align="center">
 
 <h3>Behind every digital connection, there's always a Network Engineer!</h3>
@@ -22,7 +27,3 @@
 CCNA • CEH • OCI Networking Professional • OCI DevOps Professional
 
 ---
-
-<div align="right">
-  <img src="https://komarev.com/ghpvc/?username=Az3ll3&color=FF2079&style=flat-square&label=views" alt="Profile views">
-</div>
