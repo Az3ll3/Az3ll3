@@ -1,25 +1,28 @@
 <div align="center">
 
-### Cybersecurity Engineer | Network & Cloud Security
+<h3>Behind every digital connection, there's always a Network Engineer!</h3>
 
-Cybersecurity engineer focused on infrastructure connectivity, security and cloud environments.
-
-<br>
-
-[![Email](https://img.shields.io/badge/Email-Contact-blue?style=flat-square&logo=gmail&logoColor=white)](mailto:wajihaarif.css@gmail.com)
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-Az3ll3-red?style=flat-square&logo=tryhackme&logoColor=white)](https://tryhackme.com/)
-![Profile Views](https://komarev.com/ghpvc/?username=Az3ll3\&color=FF2079\&style=for-the-badge)
+<code>Enterprise Networks</code> <code>Cloud Networking</code> <code>Data Centres</code> <code>Network Security</code> <code>Supporting AI workloads</code>
 
 </div>
 
 ---
 
-## Stack
+### Projects
 
-```txt
-C++ • Python • Bash • Linux • Git • GitHub
-Wazuh • n8n • Azure • Cisco Networking
-CCNA • CCNP • AWS • CEH • OCI DevOps Professional • OCI Networking Professional
-Kali Linux • Ubuntu • Rocky Linux • Parrot 
-```
+- **[SwitchStack](https://github.com/Az3ll3/switchstack)**: Campus networks built to survive failures.
+- **[RouterStack](https://github.com/Az3ll3/RouterStack)**: Routes traffic, breaks, gets fixed.
+- **[CAF-PolicyStack](https://github.com/Az3ll3/CAF-PolicyStack)**: Controls who gets in and who doesn't.
+- **[HeyPort](https://github.com/Az3ll3/Heyport)**: Finds weak spots before attackers do.
+- **[Malware Detection & Alerting](https://wajiha-arif-portfolio.vercel.app/assets/projects/wazuh-malware-detection.pdf)**: Spots suspicious files and emails the team.
+- **[SOC Detection](https://wajiha-arif-portfolio.vercel.app/assets/projects/soc-wazuh.pdf)**: Catches shady activity on Windows.
 
+### Certifications
+
+CCNA • CEH • OCI Networking Professional • OCI DevOps Professional
+
+---
+
+<div align="right">
+  <img src="https://komarev.com/ghpvc/?username=Az3ll3&color=FF2079&style=flat-square&label=views" alt="Profile views">
+</div>
